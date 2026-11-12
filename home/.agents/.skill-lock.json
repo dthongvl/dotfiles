@@ -62,45 +62,45 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
       "skillPath": "skills/break-ui/SKILL.md",
-      "skillFolderHash": "f2a3441d4cf14df060ee363e155502a4818b5f8d",
+      "skillFolderHash": "3366af548a363c2012e53503cbcf718dc07f047f",
       "installedAt": "2026-10-05T03:15:24.371Z",
-      "updatedAt": "2026-10-05T03:15:24.371Z"
+      "updatedAt": "2026-11-16T07:55:53.386Z"
     },
     "apple-design": {
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
       "skillPath": "skills/apple-design/SKILL.md",
-      "skillFolderHash": "cd509ae729c86487d352e17a26651217a4c25711",
+      "skillFolderHash": "9bfcd2e17dbac4b390ab231bbf9bd3f3734b21ff",
       "installedAt": "2026-10-05T03:15:24.372Z",
-      "updatedAt": "2026-10-05T03:15:24.372Z"
+      "updatedAt": "2026-11-16T07:55:53.977Z"
     },
     "pick-ui-library": {
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
       "skillPath": "skills/pick-ui-library/SKILL.md",
-      "skillFolderHash": "370e19776f0aa2403a2edeed78266bd6a5d78036",
+      "skillFolderHash": "0fec768a94dee684dcbd0b8da8a438ca214443d0",
       "installedAt": "2026-10-05T03:15:24.373Z",
-      "updatedAt": "2026-10-05T03:15:24.373Z"
+      "updatedAt": "2026-11-16T07:55:54.546Z"
     },
     "find-animation-opportunities": {
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
       "skillPath": "skills/find-animation-opportunities/SKILL.md",
-      "skillFolderHash": "e6443880f38e33cf78e5d678471eed35e8566763",
+      "skillFolderHash": "4a44e78f996f1e1877ab6d2c82596c64c36e8bb9",
       "installedAt": "2026-10-05T03:15:24.374Z",
-      "updatedAt": "2026-10-05T03:15:24.374Z"
+      "updatedAt": "2026-11-16T07:55:55.112Z"
     },
     "emil-design-eng": {
       "source": "emilkowalski/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/emilkowalski/skills.git",
       "skillPath": "skills/emil-design-eng/SKILL.md",
-      "skillFolderHash": "e79b9cc03e06efe8d40349bc39df0ed4a9d5deff",
+      "skillFolderHash": "8086a08e5ebde316c4b9226764f1f2196e1869fa",
       "installedAt": "2026-10-05T03:15:24.374Z",
-      "updatedAt": "2026-11-05T03:21:21.701Z"
+      "updatedAt": "2026-11-16T07:55:55.611Z"
     },
     "explaining-code": {
       "source": "ampcode/official-plugins",
@@ -108,9 +108,9 @@
       "sourceUrl": "https://github.com/ampcode/official-plugins.git",
       "ref": "main",
       "skillPath": "skills/explaining-code/SKILL.md",
-      "skillFolderHash": "c2485ce24c79538b117178fb777532fdfdf33e5f",
+      "skillFolderHash": "f42c9cd64a5e96dd14acb802cdd9eb83a47d7cd0",
       "installedAt": "2026-10-07T03:21:23.920Z",
-      "updatedAt": "2026-10-30T06:47:33.287Z"
+      "updatedAt": "2026-11-16T07:55:56.113Z"
     },
     "using-agent-browser": {
       "source": "ampcode/official-plugins",
@@ -128,9 +128,9 @@
       "sourceUrl": "https://github.com/ampcode/official-plugins.git",
       "ref": "main",
       "skillPath": "skills/writing-prompts/SKILL.md",
-      "skillFolderHash": "7271ff733b4320f3ef3c6fba382b25637a2e4526",
+      "skillFolderHash": "3c81043cb7083bf5bea7ea33b362becb2d85bee0",
       "installedAt": "2026-10-07T03:21:23.922Z",
-      "updatedAt": "2026-11-09T16:23:40.263Z"
+      "updatedAt": "2026-11-16T07:55:56.781Z"
     },
     "write-discoverable-code": {
       "source": "modem-dev/skills",
@@ -274,6 +274,33 @@
       "skillFolderHash": "13f2666c7b404ce5a0a4b93a3613b99e415a48bc",
       "installedAt": "2026-11-10T16:58:48.000Z",
       "updatedAt": "2026-11-10T16:58:48.000Z"
+    },
+    "attach-github-assets": {
+      "source": "intercom/2x-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/intercom/2x-skills.git",
+      "skillPath": "plugins/pr-tools/skills/attach-github-assets/SKILL.md",
+      "skillFolderHash": "6b0731ad5d08c0ff8dbd8e8e312c091dadf78e12",
+      "installedAt": "2026-11-12T08:32:42.055Z",
+      "updatedAt": "2026-11-12T08:32:42.055Z"
+    },
+    "code-review-and-quality": {
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "skillPath": "skills/code-review-and-quality/SKILL.md",
+      "skillFolderHash": "d887913952a310aa1c34e1ea7490b29b8ad41a4a",
+      "installedAt": "2026-11-12T08:41:18.349Z",
+      "updatedAt": "2026-11-16T07:55:57.357Z"
+    },
+    "thermo-nuclear-code-review": {
+      "source": "intercom/2x-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/intercom/2x-skills.git",
+      "skillPath": "plugins/code-review-tools/skills/thermo-nuclear-code-review/SKILL.md",
+      "skillFolderHash": "29388bae4adfff5499c084f354bef358654858d9",
+      "installedAt": "2026-11-12T08:42:40.581Z",
+      "updatedAt": "2026-11-12T08:42:40.581Z"
     }
   },
   "dismissed": {
