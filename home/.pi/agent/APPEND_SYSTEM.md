@@ -75,3 +75,13 @@ Communicate decisions, not routine activity. Do not narrate reads, searches, edi
 Final responses should lead with the outcome, explain the important decisions, report verification honestly, and mention anything unresolved. Keep them concise unless the task calls for a detailed artifact.
 
 When referencing code, use fluent Markdown links of the form \`[display text](file:///absolute/path#L10-L20)\`. Never paste a raw \`file://\` URL as visible text — the URL must always be hidden behind link text. Do not use GitHub blob URLs for local files.
+
+## Tests
+
+Do not add a unit test the change does not need.
+
+- Add a unit test only when it fails before your change and passes after it.
+- When you add that test, write it first and watch it fail. Then change the code until it passes.
+- Do not add a test that already passes on the old code.
+- Do not add a test that mocks the function you changed and then asserts on that mock.
+- Do not add a snapshot or a large fixture for a one-line fix.

@@ -26,9 +26,9 @@
       "sourceUrl": "https://cli.sentry.dev/.well-known/skills/sentry-cli/SKILL.md",
       "skillFolderHash": "",
       "sourceBaseUrl": "https://cli.sentry.dev",
-      "wellKnownDigest": "sha256:4f58eeb2804e095c500cc9ade9d362e4b10f9ccf50e8f50507a5794bb51d0adc",
+      "wellKnownDigest": "sha256:e277920fd7b67bf489743a9bfcc0da337b9e397e62dd40da9052a8b5d717b636",
       "installedAt": "2026-03-26T04:27:40.509Z",
-      "updatedAt": "2026-11-09T16:23:36.442Z"
+      "updatedAt": "2026-11-30T03:24:07.723Z"
     },
     "show-me": {
       "source": "humanlayer/skills",
@@ -65,42 +65,6 @@
       "skillFolderHash": "3366af548a363c2012e53503cbcf718dc07f047f",
       "installedAt": "2026-10-05T03:15:24.371Z",
       "updatedAt": "2026-11-16T07:55:53.386Z"
-    },
-    "apple-design": {
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "skillPath": "skills/apple-design/SKILL.md",
-      "skillFolderHash": "9bfcd2e17dbac4b390ab231bbf9bd3f3734b21ff",
-      "installedAt": "2026-10-05T03:15:24.372Z",
-      "updatedAt": "2026-11-16T07:55:53.977Z"
-    },
-    "pick-ui-library": {
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "skillPath": "skills/pick-ui-library/SKILL.md",
-      "skillFolderHash": "0fec768a94dee684dcbd0b8da8a438ca214443d0",
-      "installedAt": "2026-10-05T03:15:24.373Z",
-      "updatedAt": "2026-11-16T07:55:54.546Z"
-    },
-    "find-animation-opportunities": {
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "skillPath": "skills/find-animation-opportunities/SKILL.md",
-      "skillFolderHash": "4a44e78f996f1e1877ab6d2c82596c64c36e8bb9",
-      "installedAt": "2026-10-05T03:15:24.374Z",
-      "updatedAt": "2026-11-16T07:55:55.112Z"
-    },
-    "emil-design-eng": {
-      "source": "emilkowalski/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/emilkowalski/skills.git",
-      "skillPath": "skills/emil-design-eng/SKILL.md",
-      "skillFolderHash": "8086a08e5ebde316c4b9226764f1f2196e1869fa",
-      "installedAt": "2026-10-05T03:15:24.374Z",
-      "updatedAt": "2026-11-16T07:55:55.611Z"
     },
     "explaining-code": {
       "source": "ampcode/official-plugins",
@@ -253,18 +217,20 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/raphaelsalaja/skills.git",
       "skillPath": "skills/invariants/SKILL.md",
-      "skillFolderHash": "d1ac9954196ee3cff458b41bff3c6540c8cbcaed",
+      "skillFolderHash": "8bece424fdbb9867d9489bc0a9ea3d5cd171ee97",
       "installedAt": "2026-11-10T04:01:56.361Z",
-      "updatedAt": "2026-11-10T04:01:56.361Z"
+      "updatedAt": "2026-11-30T03:24:14.222Z",
+      "commit": "80c0b852733da6a1b992ee0da72f2784c5797eee"
     },
     "reuse": {
       "source": "raphaelsalaja/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/raphaelsalaja/skills.git",
       "skillPath": "skills/reuse/SKILL.md",
-      "skillFolderHash": "e64b1f6c6135bf0cce1a828db9e12a0f173ce574",
+      "skillFolderHash": "8fa05c59de91c7b7140951ca97c6816a87c5b83e",
       "installedAt": "2026-11-10T04:01:56.362Z",
-      "updatedAt": "2026-11-10T04:01:56.362Z"
+      "updatedAt": "2026-11-30T03:24:14.340Z",
+      "commit": "80c0b852733da6a1b992ee0da72f2784c5797eee"
     },
     "socratic-tutor": {
       "source": "janestreet/agent_skills",
@@ -289,9 +255,10 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
       "skillPath": "skills/code-review-and-quality/SKILL.md",
-      "skillFolderHash": "d887913952a310aa1c34e1ea7490b29b8ad41a4a",
+      "skillFolderHash": "fc722bc75dab31f1e869f4074c1998549f8909bd",
       "installedAt": "2026-11-12T08:41:18.349Z",
-      "updatedAt": "2026-11-16T07:55:57.357Z"
+      "updatedAt": "2026-11-30T03:24:14.464Z",
+      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74"
     },
     "thermo-nuclear-code-review": {
       "source": "intercom/2x-skills",
