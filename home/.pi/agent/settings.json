@@ -1,7 +1,9 @@
 {
   "$schema": "https://pi.dev/schemas/settings.schema.json",
-  "lastChangelogVersion": "1.7.0",
-  "defaultTools": ["+codemode"],
+  "lastChangelogVersion": "1.8.0",
+  "defaultTools": [
+    "+codemode"
+  ],
   "enabledModels": [
     "pi-claude-cli/claude-opus-5-5",
     "openai/gpt-6.2-sol",
@@ -22,9 +24,16 @@
         "extensions/session-breakdown.ts",
         "extensions/whimsical.ts"
       ],
-      "skills": ["skills/github", "skills/commit"],
+      "skills": [
+        "skills/github",
+        "skills/commit"
+      ],
       "prompts": [],
-      "themes": ["themes/nightowl.json", "themes/dayowl.json", "themes/modern-dark.json"]
+      "themes": [
+        "themes/nightowl.json",
+        "themes/dayowl.json",
+        "themes/modern-dark.json"
+      ]
     },
     "npm:pi-intercom",
     "npm:@plannotator/pi-extension",
@@ -34,13 +43,19 @@
     "../../workspace/.dotfiles/home/.pi/agent/extensions/pi-skill-toggle"
   ],
   "hideThinkingBlock": false,
-  "defaultThinkingLevel": "medium",
+  "defaultThinkingLevel": "high",
   "theme": "catppuccin-macchiato",
   "editorPaddingX": 1,
   "treeFilterMode": "all",
   "doubleEscapeAction": "tree",
   "showHardwareCursor": false,
-  "npmCommand": ["mise", "exec", "node", "--", "npm"],
+  "npmCommand": [
+    "mise",
+    "exec",
+    "node",
+    "--",
+    "npm"
+  ],
   "images": {
     "blockImages": false
   },
@@ -64,4 +79,3 @@
     "reasoningDrops": true
   }
 }
-

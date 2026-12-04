@@ -1,5 +1,5 @@
 {
   "default": {
-    "view_media": "google/gemini-3.8-flash:medium"
+    "view_media": "google/gemini-4-hydrogen:high"
   }
 }
